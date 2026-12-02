@@ -611,54 +611,54 @@
     <!-- Active Contribution Squares (eaten as Pac-Man passes) -->
     <rect class="c_0_0" x="35" y="22" width="11" height="11" rx="3" fill="#E9D2FC"/>
     <rect class="c_0_1" x="35" y="37" width="11" height="11" rx="3" fill="#E9D2FC"/>
-    <rect class="c_0_2" x="35" y="52" width="11" height="11" rx="3" fill="#E9D2FC"/>
-    <rect class="c_0_3" x="35" y="67" width="11" height="11" rx="3" fill="#E9D2FC"/>
+    <rect class="c_0_2" x="35" y="52" width="11" height="11" rx="3" fill="#D29EF8"/>
+    <rect class="c_0_3" x="35" y="67" width="11" height="11" rx="3" fill="#D29EF8"/>
     <rect class="c_0_4" x="35" y="82" width="11" height="11" rx="3" fill="#E9D2FC"/>
     <rect class="c_0_5" x="35" y="97" width="11" height="11" rx="3" fill="#E9D2FC"/>
-    <rect class="c_0_6" x="35" y="112" width="11" height="11" rx="3" fill="#E9D2FC"/>
-    <rect class="c_1_0" x="50" y="22" width="11" height="11" rx="3" fill="#E9D2FC"/>
+    <rect class="c_0_6" x="35" y="112" width="11" height="11" rx="3" fill="#B577F2"/>
+    <rect class="c_1_0" x="50" y="22" width="11" height="11" rx="3" fill="#B577F2"/>
     <rect class="c_1_1" x="50" y="37" width="11" height="11" rx="3" fill="#E9D2FC"/>
     <rect class="c_1_5" x="50" y="97" width="11" height="11" rx="3" fill="#E9D2FC"/>
-    <rect class="c_9_5" x="170" y="97" width="11" height="11" rx="3" fill="#D29EF8"/>
-    <rect class="c_14_1" x="245" y="37" width="11" height="11" rx="3" fill="#D29EF8"/>
+    <rect class="c_9_5" x="170" y="97" width="11" height="11" rx="3" fill="#5E1B8C"/>
+    <rect class="c_14_1" x="245" y="37" width="11" height="11" rx="3" fill="#5E1B8C"/>
     <rect class="c_28_4" x="455" y="82" width="11" height="11" rx="3" fill="#E9D2FC"/>
-    <rect class="c_29_2" x="470" y="52" width="11" height="11" rx="3" fill="#E9D2FC"/>
+    <rect class="c_29_2" x="470" y="52" width="11" height="11" rx="3" fill="#B577F2"/>
     <rect class="c_29_3" x="470" y="67" width="11" height="11" rx="3" fill="#E9D2FC"/>
     <rect class="c_29_4" x="470" y="82" width="11" height="11" rx="3" fill="#E9D2FC"/>
-    <rect class="c_30_3" x="485" y="67" width="11" height="11" rx="3" fill="#E9D2FC"/>
+    <rect class="c_30_3" x="485" y="67" width="11" height="11" rx="3" fill="#D29EF8"/>
     <rect class="c_30_4" x="485" y="82" width="11" height="11" rx="3" fill="#E9D2FC"/>
     <rect class="c_31_1" x="500" y="37" width="11" height="11" rx="3" fill="#E9D2FC"/>
-    <rect class="c_31_3" x="500" y="67" width="11" height="11" rx="3" fill="#E9D2FC"/>
-    <rect class="c_31_4" x="500" y="82" width="11" height="11" rx="3" fill="#D29EF8"/>
+    <rect class="c_31_3" x="500" y="67" width="11" height="11" rx="3" fill="#B577F2"/>
+    <rect class="c_31_4" x="500" y="82" width="11" height="11" rx="3" fill="#5E1B8C"/>
     <rect class="c_31_5" x="500" y="97" width="11" height="11" rx="3" fill="#E9D2FC"/>
-    <rect class="c_32_2" x="515" y="52" width="11" height="11" rx="3" fill="#E9D2FC"/>
+    <rect class="c_32_2" x="515" y="52" width="11" height="11" rx="3" fill="#D29EF8"/>
     <rect class="c_32_4" x="515" y="82" width="11" height="11" rx="3" fill="#E9D2FC"/>
-    <rect class="c_32_5" x="515" y="97" width="11" height="11" rx="3" fill="#E9D2FC"/>
-    <rect class="c_33_1" x="530" y="37" width="11" height="11" rx="3" fill="#E9D2FC"/>
+    <rect class="c_32_5" x="515" y="97" width="11" height="11" rx="3" fill="#B577F2"/>
+    <rect class="c_33_1" x="530" y="37" width="11" height="11" rx="3" fill="#B577F2"/>
     <rect class="c_34_2" x="545" y="52" width="11" height="11" rx="3" fill="#E9D2FC"/>
     <rect class="c_34_3" x="545" y="67" width="11" height="11" rx="3" fill="#E9D2FC"/>
     <rect class="c_34_4" x="545" y="82" width="11" height="11" rx="3" fill="#E9D2FC"/>
     <rect class="c_35_1" x="560" y="37" width="11" height="11" rx="3" fill="#E9D2FC"/>
     <rect class="c_37_0" x="590" y="22" width="11" height="11" rx="3" fill="#E9D2FC"/>
-    <rect class="c_37_2" x="590" y="52" width="11" height="11" rx="3" fill="#D29EF8"/>
-    <rect class="c_37_3" x="590" y="67" width="11" height="11" rx="3" fill="#B577F2"/>
+    <rect class="c_37_2" x="590" y="52" width="11" height="11" rx="3" fill="#5E1B8C"/>
+    <rect class="c_37_3" x="590" y="67" width="11" height="11" rx="3" fill="#5E1B8C"/>
     <rect class="c_46_2" x="725" y="52" width="11" height="11" rx="3" fill="#E9D2FC"/>
-    <rect class="c_46_4" x="725" y="82" width="11" height="11" rx="3" fill="#E9D2FC"/>
+    <rect class="c_46_4" x="725" y="82" width="11" height="11" rx="3" fill="#D29EF8"/>
     <rect class="c_46_5" x="725" y="97" width="11" height="11" rx="3" fill="#E9D2FC"/>
     <rect class="c_48_2" x="755" y="52" width="11" height="11" rx="3" fill="#E9D2FC"/>
-    <rect class="c_48_3" x="755" y="67" width="11" height="11" rx="3" fill="#E9D2FC"/>
-    <rect class="c_48_4" x="755" y="82" width="11" height="11" rx="3" fill="#E9D2FC"/>
+    <rect class="c_48_3" x="755" y="67" width="11" height="11" rx="3" fill="#D29EF8"/>
+    <rect class="c_48_4" x="755" y="82" width="11" height="11" rx="3" fill="#D29EF8"/>
     <rect class="c_49_0" x="770" y="22" width="11" height="11" rx="3" fill="#E9D2FC"/>
     <rect class="c_49_4" x="770" y="82" width="11" height="11" rx="3" fill="#E9D2FC"/>
     <rect class="c_50_2" x="785" y="52" width="11" height="11" rx="3" fill="#E9D2FC"/>
     <rect class="c_50_4" x="785" y="82" width="11" height="11" rx="3" fill="#E9D2FC"/>
-    <rect class="c_50_6" x="785" y="112" width="11" height="11" rx="3" fill="#E9D2FC"/>
-    <rect class="c_51_0" x="800" y="22" width="11" height="11" rx="3" fill="#E9D2FC"/>
+    <rect class="c_50_6" x="785" y="112" width="11" height="11" rx="3" fill="#D29EF8"/>
+    <rect class="c_51_0" x="800" y="22" width="11" height="11" rx="3" fill="#D29EF8"/>
     <rect class="c_51_1" x="800" y="37" width="11" height="11" rx="3" fill="#E9D2FC"/>
     <rect class="c_51_3" x="800" y="67" width="11" height="11" rx="3" fill="#E9D2FC"/>
-    <rect class="c_51_4" x="800" y="82" width="11" height="11" rx="3" fill="#E9D2FC"/>
-    <rect class="c_51_5" x="800" y="97" width="11" height="11" rx="3" fill="#D29EF8"/>
-    <rect class="c_51_6" x="800" y="112" width="11" height="11" rx="3" fill="#D29EF8"/>
+    <rect class="c_51_4" x="800" y="82" width="11" height="11" rx="3" fill="#D29EF8"/>
+    <rect class="c_51_5" x="800" y="97" width="11" height="11" rx="3" fill="#5E1B8C"/>
+    <rect class="c_51_6" x="800" y="112" width="11" height="11" rx="3" fill="#5E1B8C"/>
     <rect class="c_52_3" x="815" y="67" width="11" height="11" rx="3" fill="#5E1B8C"/>
 
     <!-- Animated Pac-Man -->

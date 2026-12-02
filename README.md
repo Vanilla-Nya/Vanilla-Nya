@@ -1,6 +1,8 @@
+<!-- HERO_BANNER_START -->
 <p align="center">
-  <img src="./assets/banner.gif" alt="Vanilla-Nya — Building for the web." width="100%" />
+  <img src="./assets/banner-night.gif" alt="Vanilla-Nya — Good night~ ♪" width="100%" />
 </p>
+<!-- HERO_BANNER_END -->
 
 <p align="center">
   <a href="https://github.com/Vanilla-Nya?tab=repositories">

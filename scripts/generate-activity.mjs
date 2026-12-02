@@ -609,9 +609,30 @@ async function main() {
     'utf8'
   );
 
-  // Swap countdown section in README between countdown.svg and elysia-birthday.gif on Nov 11 (WIB)
+  // Swap hero banner by WIB time-of-day & countdown section on Nov 11 (WIB)
+  const wibHour = new Date(Date.now() + 7 * 60 * 60 * 1000).getUTCHours();
+  let heroBannerFile = 'banner-night.gif';
+  let heroAlt = 'Vanilla-Nya — Good night~ ♪';
+  if (wibHour >= 5 && wibHour < 11) {
+    heroBannerFile = 'banner-morning.gif';
+    heroAlt = 'Vanilla-Nya — Good morning~ ♪';
+  } else if (wibHour >= 11 && wibHour < 18) {
+    heroBannerFile = 'banner-noon.gif';
+    heroAlt = 'Vanilla-Nya — Building for the web.';
+  }
+
   if (fs.existsSync(README_PATH)) {
-    const readme = fs.readFileSync(README_PATH, 'utf8');
+    let readme = fs.readFileSync(README_PATH, 'utf8');
+    const heroBlock = `<!-- HERO_BANNER_START -->
+<p align="center">
+  <img src="./assets/${heroBannerFile}" alt="${heroAlt}" width="100%" />
+</p>
+<!-- HERO_BANNER_END -->`;
+    const heroRegex = /<!-- HERO_BANNER_START -->[\s\S]*?<!-- HERO_BANNER_END -->/;
+    if (heroRegex.test(readme)) {
+      readme = readme.replace(heroRegex, heroBlock);
+    }
+
     const block = countdownInfo.isBirthday
       ? `<!-- COUNTDOWN_START -->
 <p align="center">
@@ -625,9 +646,12 @@ async function main() {
 <!-- COUNTDOWN_END -->`;
     const markerRegex = /<!-- COUNTDOWN_START -->[\s\S]*?<!-- COUNTDOWN_END -->/;
     if (markerRegex.test(readme)) {
-      fs.writeFileSync(README_PATH, readme.replace(markerRegex, block), 'utf8');
+      readme = readme.replace(markerRegex, block);
     }
+    fs.writeFileSync(README_PATH, readme, 'utf8');
   }
+
+  console.log(`Active hero banner (WIB hour=${wibHour}): ${heroBannerFile}`);
 
   console.log(
     `Updated activity.svg (contributions=${contrib.totalContributions}, stars=${stars}, followers=${user.followers}, projects=${projectCount})`
