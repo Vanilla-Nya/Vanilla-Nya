@@ -26,3 +26,16 @@
     <img src="./assets/card-mapotech.svg" width="48%" alt="MAPOTECH" />
   </a>
 </p>
+
+<br />
+
+<h2 align="center">Activity</h2>
+<p align="center"><sub>A look at my GitHub activity.</sub></p>
+
+<p align="center">
+  <img src="./assets/activity.svg" width="100%" alt="GitHub Activity &amp; Languages" />
+</p>
+
+<p align="center">
+  <img src="./assets/pacman-activity.svg" width="100%" alt="Animated Pac-Man Contribution Graph" />
+</p>

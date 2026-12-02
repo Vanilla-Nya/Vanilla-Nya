@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="198" viewBox="0 0 860 198" fill="none">
+  <defs>
+    <clipPath id="langBarClip">
+      <rect x="38" y="142" width="784" height="9" rx="4.5"/>
+    </clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="858" height="196" rx="16" fill="#FFFFFF" stroke="#E2C4F9" stroke-width="1.5"/>
+
+  <!-- Stat Dividers -->
+  <line x1="216" y1="28" x2="216" y2="86" stroke="#E2C4F9" stroke-width="1.2"/>
+  <line x1="426" y1="28" x2="426" y2="86" stroke="#E2C4F9" stroke-width="1.2"/>
+  <line x1="636" y1="28" x2="636" y2="86" stroke="#E2C4F9" stroke-width="1.2"/>
+
+  <!-- Stats -->
+  
+    <text x="38" y="58" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="30" font-weight="800" fill="#5E1B8C">246</text>
+    <text x="38" y="82" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600" fill="#7E4A9E">Contributions</text>
+    <text x="246" y="58" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="30" font-weight="800" fill="#5E1B8C">2</text>
+    <text x="246" y="82" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600" fill="#7E4A9E">Stars</text>
+    <text x="456" y="58" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="30" font-weight="800" fill="#5E1B8C">5</text>
+    <text x="456" y="82" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600" fill="#7E4A9E">Followers</text>
+    <text x="666" y="58" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="30" font-weight="800" fill="#5E1B8C">9</text>
+    <text x="666" y="82" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600" fill="#7E4A9E">Projects</text>
+
+  <!-- Horizontal Divider -->
+  <line x1="38" y1="108" x2="822" y2="108" stroke="#E2C4F9" stroke-width="1.2"/>
+
+  <!-- Languages Header & Bar -->
+  <text x="38" y="131" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="700" fill="#5E1B8C">Languages</text>
+
+  <g clip-path="url(#langBarClip)">
+      <rect x="38" y="142" width="404" height="9" fill="#5E1B8C"/>
+      <rect x="442" y="142" width="177" height="9" fill="#B577F2"/>
+      <rect x="619" y="142" width="121" height="9" fill="#FFB5E8"/>
+      <rect x="740" y="142" width="37" height="9" fill="#8F5CD9"/>
+      <rect x="777" y="142" width="45" height="9" fill="#E2C4F9"/>
+  </g>
+
+  <!-- Language Legend -->
+  
+    <circle cx="43" cy="173" r="4.5" fill="#5E1B8C"/>
+    <text x="54" y="177" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600" fill="#7E4A9E">JavaScript 51.6%</text>
+    <circle cx="199" cy="173" r="4.5" fill="#B577F2"/>
+    <text x="210" y="177" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600" fill="#7E4A9E">Dart 22.5%</text>
+    <circle cx="355" cy="173" r="4.5" fill="#FFB5E8"/>
+    <text x="366" y="177" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600" fill="#7E4A9E">HTML 15.4%</text>
+    <circle cx="511" cy="173" r="4.5" fill="#8F5CD9"/>
+    <text x="522" y="177" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600" fill="#7E4A9E">Java 4.7%</text>
+    <circle cx="667" cy="173" r="4.5" fill="#E2C4F9"/>
+    <text x="678" y="177" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600" fill="#7E4A9E">Other 5.8%</text>
+</svg>
