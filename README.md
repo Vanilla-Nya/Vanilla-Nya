@@ -59,7 +59,7 @@
 
 <p align="center">
   <a href="https://jti.polije.ac.id/jtiaspirasi">
-    <img src="./assets/campus-aspirasi.svg" width="100%" alt="AspirasiJTI — Portal Pelaporan JTI Polije" />
+    <img src="./assets/campus-aspirasi.gif" width="100%" alt="AspirasiJTI — Portal Pelaporan JTI Polije" />
   </a>
 </p>
 
