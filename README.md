@@ -48,6 +48,14 @@
 
 <br />
 
+<!-- COUNTDOWN_START -->
+<p align="center">
+  <img src="./assets/countdown.svg" width="100%" alt="Countdown to 11.11 ♪" />
+</p>
+<!-- COUNTDOWN_END -->
+
+<br />
+
 <h2 align="center">Activity</h2>
 <p align="center"><sub>A look at my GitHub activity.</sub></p>
 

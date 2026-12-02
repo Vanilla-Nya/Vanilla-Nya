@@ -4,6 +4,7 @@ import path from 'node:path';
 const USERNAME = 'Vanilla-Nya';
 const ROOT = path.resolve(import.meta.dirname, '..');
 const ASSETS_DIR = path.join(ROOT, 'assets');
+const README_PATH = path.join(ROOT, 'README.md');
 const OUTFIT_FONT_PATH = path.join(ASSETS_DIR, 'fonts', 'Outfit.woff2');
 const OUTFIT_B64 = fs.existsSync(OUTFIT_FONT_PATH)
   ? fs.readFileSync(OUTFIT_FONT_PATH).toString('base64')
@@ -444,6 +445,103 @@ function buildPacmanSvg(cells) {
 `;
 }
 
+function getCountdownInfo() {
+  // Use WIB (UTC+7) so Nov 11 starts & ends at midnight Indonesia time
+  const wibNow = new Date(Date.now() + 7 * 60 * 60 * 1000);
+  const year = wibNow.getUTCFullYear();
+  const month = wibNow.getUTCMonth() + 1;
+  const day = wibNow.getUTCDate();
+
+  const isBirthday = month === 11 && day === 11;
+  const targetYear = month > 11 || (month === 11 && day > 11) ? year + 1 : year;
+  const todayMs = Date.UTC(year, month - 1, day);
+  const targetMs = Date.UTC(targetYear, 10, 11); // Nov = 10 (0-indexed)
+  const prevTargetMs = Date.UTC(targetYear - 1, 10, 11);
+
+  const daysLeft = Math.max(0, Math.round((targetMs - todayMs) / 86400000));
+  const cycleDays = Math.max(1, Math.round((targetMs - prevTargetMs) / 86400000));
+  const progress = Math.min(1, Math.max(0.02, (cycleDays - daysLeft) / cycleDays));
+
+  // Calendar months + remaining days breakdown
+  let months = (targetYear - year) * 12 + (11 - month);
+  let remDays = 11 - day;
+  if (remDays < 0) {
+    months -= 1;
+    const prevMonthDays = new Date(Date.UTC(year, month, 0)).getUTCDate();
+    remDays = prevMonthDays - day + 11;
+  }
+
+  return { isBirthday, targetYear, daysLeft, months, remDays, progress };
+}
+
+function buildCountdownSvg(info) {
+  const width = 860;
+  const height = 148;
+  const barW = 408;
+  const fillW = Math.max(12, Math.round(barW * info.progress));
+  const pctText = `${Math.round(info.progress * 100)}%`;
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" fill="none">
+  <style>
+    ${OUTFIT_STYLE}
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.35; transform: scale(0.9); }
+      50% { opacity: 1; transform: scale(1.12); }
+    }
+    .sp1 { transform-box: fill-box; transform-origin: center; animation: twinkle 2.8s ease-in-out infinite; }
+    .sp2 { transform-box: fill-box; transform-origin: center; animation: twinkle 3.4s ease-in-out 0.9s infinite; }
+  </style>
+  <defs>
+    <linearGradient id="cdBg" x1="0" y1="0" x2="860" y2="148" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#F8F4FF"/>
+      <stop offset="100%" stop-color="#FFF0F9"/>
+    </linearGradient>
+    <linearGradient id="cdBar" x1="104" y1="0" x2="512" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B577F2"/>
+      <stop offset="100%" stop-color="#FFB5E8"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="${width - 2}" height="${height - 2}" rx="16" fill="url(#cdBg)" stroke="${REV.border}" stroke-width="1.5"/>
+
+  <!-- Left 11.11 Calendar / Gift Badge -->
+  <rect x="24" y="24" width="64" height="68" rx="14" fill="#FFFFFF" stroke="${REV.border}" stroke-width="1.4"/>
+  <rect x="24" y="24" width="64" height="20" rx="14" fill="#B577F2"/>
+  <rect x="24" y="34" width="64" height="10" fill="#B577F2"/>
+  <text x="56" y="38.5" font-family="${FONT_FAMILY}" font-size="9.5" font-weight="800" letter-spacing="1" fill="#FFFFFF" text-anchor="middle">NOV</text>
+  <text x="56" y="75" font-family="${FONT_FAMILY}" font-size="26" font-weight="800" fill="${REV.heading}" text-anchor="middle">11</text>
+
+  <!-- Title & Subtitle -->
+  <text x="106" y="45" font-family="${FONT_FAMILY}" font-size="20" font-weight="800" fill="${REV.heading}">Countdown to 11.11 ♪</text>
+  <text x="106" y="68" font-family="${FONT_FAMILY}" font-size="13" font-weight="500" fill="${REV.body}">Special birthday surprise unlocks on November 11, ${info.targetYear}</text>
+
+  <!-- Progress Track -->
+  <rect x="106" y="84" width="${barW}" height="8" rx="4" fill="#E9DDFB"/>
+  <rect x="106" y="84" width="${fillW}" height="8" rx="4" fill="url(#cdBar)"/>
+  <text x="106" y="112" font-family="${FONT_FAMILY}" font-size="11" font-weight="600" fill="${REV.body}">${pctText} of the way there · resets automatically after Nov 11</text>
+
+  <!-- Twinkling Sparkles -->
+  <path class="sp1" d="M532 34 L534.5 27 L537 34 L544 36.5 L537 39 L534.5 46 L532 39 L525 36.5 Z" fill="#B577F2"/>
+  <path class="sp2" d="M548 112 L550 106 L552 112 L558 114 L552 116 L550 122 L548 116 L542 114 Z" fill="#FFB5E8"/>
+
+  <!-- Right Countdown Tiles -->
+  <rect x="572" y="24" width="84" height="100" rx="14" fill="#FFFFFF" stroke="${REV.border}" stroke-width="1.3"/>
+  <text x="614" y="76" font-family="${FONT_FAMILY}" font-size="34" font-weight="800" fill="${REV.heading}" text-anchor="middle">${info.months}</text>
+  <text x="614" y="102" font-family="${FONT_FAMILY}" font-size="11" font-weight="700" letter-spacing="0.8" fill="${REV.body}" text-anchor="middle">MONTHS</text>
+
+  <rect x="668" y="24" width="84" height="100" rx="14" fill="#FFFFFF" stroke="${REV.border}" stroke-width="1.3"/>
+  <text x="710" y="76" font-family="${FONT_FAMILY}" font-size="34" font-weight="800" fill="${REV.heading}" text-anchor="middle">${info.remDays}</text>
+  <text x="710" y="102" font-family="${FONT_FAMILY}" font-size="11" font-weight="700" letter-spacing="0.8" fill="${REV.body}" text-anchor="middle">DAYS</text>
+
+  <rect x="764" y="24" width="72" height="100" rx="14" fill="#F8F4FF" stroke="${REV.border}" stroke-width="1.3"/>
+  <text x="800" y="74" font-family="${FONT_FAMILY}" font-size="24" font-weight="800" fill="${REV.primary}" text-anchor="middle">${info.daysLeft}</text>
+  <text x="800" y="100" font-family="${FONT_FAMILY}" font-size="10" font-weight="700" letter-spacing="0.6" fill="${REV.body}" text-anchor="middle">TOTAL</text>
+  <text x="800" y="112" font-family="${FONT_FAMILY}" font-size="10" font-weight="700" letter-spacing="0.6" fill="${REV.body}" text-anchor="middle">DAYS</text>
+</svg>
+`;
+}
+
 async function main() {
   const [user, repos, contrib] = await Promise.all([
     fetchJson(`https://api.github.com/users/${USERNAME}`),
@@ -495,6 +593,8 @@ async function main() {
   });
 
   const pacmanSvg = buildPacmanSvg(contrib.cells);
+  const countdownInfo = getCountdownInfo();
+  const countdownSvg = buildCountdownSvg(countdownInfo);
 
   fs.mkdirSync(ASSETS_DIR, { recursive: true });
   fs.writeFileSync(path.join(ASSETS_DIR, 'activity.svg'), activitySvg, 'utf8');
@@ -503,12 +603,40 @@ async function main() {
     pacmanSvg,
     'utf8'
   );
+  fs.writeFileSync(
+    path.join(ASSETS_DIR, 'countdown.svg'),
+    countdownSvg,
+    'utf8'
+  );
+
+  // Swap countdown section in README between countdown.svg and elysia-birthday.gif on Nov 11 (WIB)
+  if (fs.existsSync(README_PATH)) {
+    const readme = fs.readFileSync(README_PATH, 'utf8');
+    const block = countdownInfo.isBirthday
+      ? `<!-- COUNTDOWN_START -->
+<p align="center">
+  <img src="./assets/elysia-birthday.gif" width="100%" alt="Happy Birthday Elysia~ ♪ (11.11)" />
+</p>
+<!-- COUNTDOWN_END -->`
+      : `<!-- COUNTDOWN_START -->
+<p align="center">
+  <img src="./assets/countdown.svg" width="100%" alt="Countdown to 11.11 ♪" />
+</p>
+<!-- COUNTDOWN_END -->`;
+    const markerRegex = /<!-- COUNTDOWN_START -->[\s\S]*?<!-- COUNTDOWN_END -->/;
+    if (markerRegex.test(readme)) {
+      fs.writeFileSync(README_PATH, readme.replace(markerRegex, block), 'utf8');
+    }
+  }
 
   console.log(
     `Updated activity.svg (contributions=${contrib.totalContributions}, stars=${stars}, followers=${user.followers}, projects=${projectCount})`
   );
   console.log(
     `Updated pacman-activity.svg (${contrib.cells.length} days, ${contrib.cells.filter((c) => c.level > 0).length} active)`
+  );
+  console.log(
+    `Updated countdown.svg (isBirthday=${countdownInfo.isBirthday}, daysLeft=${countdownInfo.daysLeft}, target=${countdownInfo.targetYear}-11-11)`
   );
 }
 
