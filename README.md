@@ -29,6 +29,17 @@
 
 <br />
 
+<h2 align="center">Achievements &amp; Milestones</h2>
+<p align="center"><sub>Highlights from Relva Studio &amp; engineering journey.</sub></p>
+
+<p align="center">
+  <a href="https://relvastudio.com">
+    <img src="./assets/achievements.svg" width="100%" alt="Relva Studio Achievements &amp; Milestones" />
+  </a>
+</p>
+
+<br />
+
 <h2 align="center">Activity</h2>
 <p align="center"><sub>A look at my GitHub activity.</sub></p>
 
@@ -61,4 +72,12 @@
     <img src="./assets/game/btn-new-game.svg" height="38" alt="New Game" />
   </a>
 </p>
+<!-- GAME_BOARD_END -->
+
+<br />
+
+<h2 align="center">Mini-game</h2>
+<p align="center"><sub>Play REV Tic-Tac-Toe against Elysia! Click any tile to make your move via GitHub Issues.</sub></p>
+
+<!-- GAME_BOARD_START -->
 <!-- GAME_BOARD_END -->
