@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="186" height="44" viewBox="0 0 186 44" fill="none">
+  <defs>
+    <linearGradient id="btnPrimary" x1="0" y1="0" x2="186" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5E1B8C"/>
+      <stop offset="100%" stop-color="#B577F2"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="184" height="42" rx="12" fill="url(#btnPrimary)"/>
+  <rect x="1" y="1" width="184" height="42" rx="12" stroke="#E2C4F9" stroke-width="1"/>
+  <text x="82" y="27" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">Browse projects</text>
+  <path d="M148 22 H160 M155 17 L160 22 L155 27" stroke="#FFB5E8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

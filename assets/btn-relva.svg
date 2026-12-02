@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="186" height="44" viewBox="0 0 186 44" fill="none">
+  <rect x="1" y="1" width="184" height="42" rx="12" fill="#FFFFFF"/>
+  <rect x="1" y="1" width="184" height="42" rx="12" stroke="#E2C4F9" stroke-width="1.5"/>
+  <text x="83" y="27" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="700" fill="#5E1B8C" text-anchor="middle">Visit Relva Studio</text>
+  <path d="M150 26 L159 17 M152 17 H159 V24" stroke="#B577F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

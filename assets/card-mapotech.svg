@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="275" viewBox="0 0 430 275" fill="none">
+  <defs>
+    <radialGradient id="mapoGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(215 76) rotate(90) scale(70 110)">
+      <stop offset="0%" stop-color="#B577F2" stop-opacity="0.38"/>
+      <stop offset="65%" stop-color="#FFB5E8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#F0F5FA" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mapoTopBg" x1="16" y1="16" x2="414" y2="146" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F0F5FA"/>
+      <stop offset="100%" stop-color="#FFF0F9"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card Shell -->
+  <rect x="1" y="1" width="428" height="273" rx="16" fill="#FFFFFF" stroke="#E2C4F9" stroke-width="1.5"/>
+
+  <!-- Top Illustration Container -->
+  <rect x="14" y="14" width="402" height="132" rx="12" fill="url(#mapoTopBg)" stroke="#E2C4F9" stroke-width="1"/>
+  <rect x="14" y="14" width="402" height="132" rx="12" fill="url(#mapoGlow)"/>
+
+  <!-- Wireframe Card Mockup (mirroring right card in screenshot) -->
+  <rect x="115" y="34" width="200" height="92" rx="12" fill="#FFFFFF" stroke="#E2C4F9" stroke-width="1.4"/>
+  <!-- Accent floating dot bottom-left -->
+  <circle cx="115" cy="126" r="5" fill="#B577F2" stroke="#FFFFFF" stroke-width="1.5"/>
+  <!-- Wireframe text bars on left -->
+  <rect x="133" y="53" width="96" height="6" rx="3" fill="#5E1B8C" opacity="0.75"/>
+  <rect x="133" y="67" width="118" height="5" rx="2.5" fill="#E2C4F9"/>
+  <rect x="133" y="81" width="110" height="5" rx="2.5" fill="#FFB5E8" opacity="0.85"/>
+  <rect x="133" y="95" width="76" height="5" rx="2.5" fill="#B577F2" opacity="0.5"/>
+  <!-- Right circular badge with medical/plus icon -->
+  <circle cx="277" cy="79" r="20" fill="#F8F4FF" stroke="#E2C4F9" stroke-width="1.3"/>
+  <path d="M277 71 V87 M269 79 H285" stroke="#5E1B8C" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- Category Label -->
+  <text x="20" y="176" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="700" letter-spacing="1.4" fill="#B577F2">HEALTHCARE PLATFORM</text>
+
+  <!-- Project Title -->
+  <text x="20" y="202" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="20" font-weight="800" fill="#5E1B8C">MAPOTECH</text>
+
+  <!-- Short Description -->
+  <text x="20" y="224" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="500" fill="#7E4A9E">Connected digital health ecosystem for clinics &amp; pharmacies.</text>
+
+  <!-- Bottom Tech Pill -->
+  <rect x="20" y="238" width="122" height="22" rx="11" fill="#F0F5FA" stroke="#E2C4F9" stroke-width="1"/>
+  <circle cx="32" cy="249" r="3.5" fill="#FFB5E8"/>
+  <text x="41" y="253" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="600" fill="#5E1B8C">Flutter / Supabase</text>
+
+  <!-- Bottom Right Arrow -->
+  <path d="M392 249 H406 M400 243 L406 249 L400 255" stroke="#B577F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
