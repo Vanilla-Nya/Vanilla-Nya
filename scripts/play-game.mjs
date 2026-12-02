@@ -7,6 +7,14 @@ const ROOT = path.resolve(import.meta.dirname, '..');
 const STATE_PATH = path.join(ROOT, 'game', 'tictactoe.json');
 const GAME_ASSETS_DIR = path.join(ROOT, 'assets', 'game');
 const README_PATH = path.join(ROOT, 'README.md');
+const OUTFIT_FONT_PATH = path.join(ROOT, 'assets', 'fonts', 'Outfit.woff2');
+const OUTFIT_B64 = fs.existsSync(OUTFIT_FONT_PATH)
+  ? fs.readFileSync(OUTFIT_FONT_PATH).toString('base64')
+  : '';
+const OUTFIT_STYLE = OUTFIT_B64
+  ? `<style>@font-face { font-family: 'Outfit'; font-style: normal; font-weight: 100 900; src: url('data:font/woff2;base64,${OUTFIT_B64}') format('woff2'); } text { font-family: 'Outfit', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; }</style>`
+  : '';
+const FONT_FAMILY = "'Outfit', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif";
 
 // MAPOTECH REV Mode Palette
 const REV = {
@@ -105,11 +113,12 @@ function buildCellSvg(index, value, isWinningCell, isFinished) {
   const opacity = isFinished ? '0.45' : '1';
   const hintColor = isFinished ? '#D8CEF0' : '#C9B3E8';
   return `<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" fill="none">
+  ${OUTFIT_STYLE}
   <g opacity="${opacity}">
     <rect x="2" y="2" width="92" height="92" rx="18" fill="${REV.card}" stroke="${REV.border}" stroke-width="1.5"/>
     <rect x="9" y="9" width="78" height="78" rx="13" fill="${REV.bg}"/>
     <circle cx="48" cy="48" r="4" fill="${hintColor}"/>
-    <text x="80" y="82" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="700" fill="${hintColor}" text-anchor="end">${num}</text>
+    <text x="80" y="82" font-family="${FONT_FAMILY}" font-size="10" font-weight="700" fill="${hintColor}" text-anchor="end">${num}</text>
   </g>
 </svg>
 `;
@@ -141,26 +150,28 @@ function buildStatusSvg(state) {
   }
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="380" height="92" viewBox="0 0 380 92" fill="none">
+  ${OUTFIT_STYLE}
   <rect x="1" y="1" width="378" height="90" rx="16" fill="${REV.card}" stroke="${REV.border}" stroke-width="1.5"/>
 
   <rect x="16" y="14" width="114" height="22" rx="11" fill="${badgeBg}" stroke="${REV.border}" stroke-width="1"/>
-  <text x="73" y="29" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="800" letter-spacing="0.8" fill="${badgeColor}" text-anchor="middle">${badge}</text>
+  <text x="73" y="29" font-family="${FONT_FAMILY}" font-size="10" font-weight="800" letter-spacing="0.8" fill="${badgeColor}" text-anchor="middle">${badge}</text>
 
-  <text x="362" y="29" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="700" fill="${REV.body}" text-anchor="end">You ${state.scores.player}  ·  Draw ${state.scores.draws}  ·  Elysia ${state.scores.bot}</text>
+  <text x="362" y="29" font-family="${FONT_FAMILY}" font-size="11.5" font-weight="700" fill="${REV.body}" text-anchor="end">You ${state.scores.player}  ·  Draw ${state.scores.draws}  ·  Elysia ${state.scores.bot}</text>
 
   <line x1="16" y1="47" x2="364" y2="47" stroke="${REV.border}" stroke-width="1"/>
 
-  <text x="190" y="71" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600" fill="${REV.heading}" text-anchor="middle">${message}</text>
+  <text x="190" y="71" font-family="${FONT_FAMILY}" font-size="13" font-weight="600" fill="${REV.heading}" text-anchor="middle">${message}</text>
 </svg>
 `;
 }
 
 function buildNewGameBtnSvg() {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="156" height="38" viewBox="0 0 156 38" fill="none">
+  ${OUTFIT_STYLE}
   <rect x="1" y="1" width="154" height="36" rx="11" fill="${REV.card}" stroke="${REV.border}" stroke-width="1.5"/>
   <path d="M29 19 A7 7 0 1 1 31 24" stroke="${REV.primary}" stroke-width="2" stroke-linecap="round"/>
   <path d="M26 16 L29 20 L33 17" stroke="${REV.primary}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="90" y="23.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5" font-weight="700" fill="${REV.heading}" text-anchor="middle">New Game</text>
+  <text x="90" y="23.5" font-family="${FONT_FAMILY}" font-size="12.5" font-weight="700" fill="${REV.heading}" text-anchor="middle">New Game</text>
 </svg>
 `;
 }

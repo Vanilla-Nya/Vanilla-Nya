@@ -4,6 +4,14 @@ import path from 'node:path';
 const USERNAME = 'Vanilla-Nya';
 const ROOT = path.resolve(import.meta.dirname, '..');
 const ASSETS_DIR = path.join(ROOT, 'assets');
+const OUTFIT_FONT_PATH = path.join(ASSETS_DIR, 'fonts', 'Outfit.woff2');
+const OUTFIT_B64 = fs.existsSync(OUTFIT_FONT_PATH)
+  ? fs.readFileSync(OUTFIT_FONT_PATH).toString('base64')
+  : '';
+const OUTFIT_STYLE = OUTFIT_B64
+  ? `@font-face { font-family: 'Outfit'; font-style: normal; font-weight: 100 900; src: url('data:font/woff2;base64,${OUTFIT_B64}') format('woff2'); } text { font-family: 'Outfit', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; }`
+  : `text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif; }`;
+const FONT_FAMILY = "'Outfit', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif";
 
 // MAPOTECH REV Mode Palette
 const REV = {
@@ -110,8 +118,8 @@ function buildActivitySvg({ stats, languages }) {
   const statsSvg = cols
     .map(
       (c) => `
-    <text x="${c.x}" y="58" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="30" font-weight="800" fill="${REV.heading}">${escapeXml(c.value)}</text>
-    <text x="${c.x}" y="82" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600" fill="${REV.body}">${escapeXml(c.label)}</text>`
+    <text x="${c.x}" y="58" font-family="${FONT_FAMILY}" font-size="30" font-weight="800" fill="${REV.heading}">${escapeXml(c.value)}</text>
+    <text x="${c.x}" y="82" font-family="${FONT_FAMILY}" font-size="13" font-weight="600" fill="${REV.body}">${escapeXml(c.label)}</text>`
     )
     .join('');
 
@@ -141,11 +149,12 @@ function buildActivitySvg({ stats, languages }) {
       const lx = barX + idx * stepX;
       return `
     <circle cx="${lx + 5}" cy="173" r="4.5" fill="${lang.color}"/>
-    <text x="${lx + 16}" y="177" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600" fill="${REV.body}">${escapeXml(lang.name)} ${lang.pct.toFixed(1)}%</text>`;
+    <text x="${lx + 16}" y="177" font-family="${FONT_FAMILY}" font-size="12" font-weight="600" fill="${REV.body}">${escapeXml(lang.name)} ${lang.pct.toFixed(1)}%</text>`;
     })
     .join('');
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" fill="none">
+  <style>${OUTFIT_STYLE}</style>
   <defs>
     <clipPath id="langBarClip">
       <rect x="${barX}" y="${barY}" width="${barW}" height="${barH}" rx="4.5"/>
@@ -166,7 +175,7 @@ function buildActivitySvg({ stats, languages }) {
   <line x1="38" y1="108" x2="822" y2="108" stroke="${REV.border}" stroke-width="1.2"/>
 
   <!-- Languages Header & Bar -->
-  <text x="38" y="131" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="700" fill="${REV.heading}">Languages</text>
+  <text x="38" y="131" font-family="${FONT_FAMILY}" font-size="13" font-weight="700" fill="${REV.heading}">Languages</text>
 
   <g clip-path="url(#langBarClip)">
       ${segmentsSvg}
@@ -360,6 +369,7 @@ function buildPacmanSvg(cells) {
   </defs>
 
   <style>
+    ${OUTFIT_STYLE}
     @keyframes pacMove {
       ${moveFrames}
       96%, 100% { transform: translate(${px(cols + 1)}px, ${py(3)}px); }
@@ -425,11 +435,11 @@ function buildPacmanSvg(cells) {
 
   <!-- Footer label & REV scale legend -->
   <circle cx="38" cy="143" r="3.5" fill="#FFC83D" stroke="#5E1B8C" stroke-width="0.9"/>
-  <text x="48" y="147" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="600" fill="${REV.body}">Live contribution graph</text>
+  <text x="48" y="147" font-family="${FONT_FAMILY}" font-size="11" font-weight="600" fill="${REV.body}">Live contribution graph</text>
 
-  <text x="716" y="147" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" font-weight="600" fill="${REV.body}">Less</text>
+  <text x="716" y="147" font-family="${FONT_FAMILY}" font-size="10.5" font-weight="600" fill="${REV.body}">Less</text>
   ${legendBoxes}
-  <text x="819" y="147" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" font-weight="600" fill="${REV.body}">More</text>
+  <text x="819" y="147" font-family="${FONT_FAMILY}" font-size="10.5" font-weight="600" fill="${REV.body}">More</text>
 </svg>
 `;
 }
