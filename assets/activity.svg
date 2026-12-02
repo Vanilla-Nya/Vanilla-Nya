@@ -15,7 +15,7 @@
 
   <!-- Stats -->
   
-    <text x="38" y="58" font-family="'Outfit', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="30" font-weight="800" fill="#5E1B8C">257</text>
+    <text x="38" y="58" font-family="'Outfit', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="30" font-weight="800" fill="#5E1B8C">258</text>
     <text x="38" y="82" font-family="'Outfit', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600" fill="#7E4A9E">Contributions</text>
     <text x="246" y="58" font-family="'Outfit', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="30" font-weight="800" fill="#5E1B8C">2</text>
     <text x="246" y="82" font-family="'Outfit', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600" fill="#7E4A9E">Stars</text>

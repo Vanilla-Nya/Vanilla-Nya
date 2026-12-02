@@ -609,28 +609,28 @@ async function main() {
     'utf8'
   );
 
-  // Swap hero banner by WIB time-of-day & countdown section on Nov 11 (WIB)
+  // Swap time-of-day indicator card by WIB hour & countdown section on Nov 11 (WIB)
   const wibHour = new Date(Date.now() + 7 * 60 * 60 * 1000).getUTCHours();
-  let heroBannerFile = 'banner-night.gif';
-  let heroAlt = 'Vanilla-Nya — Good night~ ♪';
+  let timeFile = 'time-night.gif';
+  let timeAlt = 'Good night~ ♪ (WIB)';
   if (wibHour >= 5 && wibHour < 11) {
-    heroBannerFile = 'banner-morning.gif';
-    heroAlt = 'Vanilla-Nya — Good morning~ ♪';
+    timeFile = 'time-morning.gif';
+    timeAlt = 'Good morning~ ♪ (WIB)';
   } else if (wibHour >= 11 && wibHour < 18) {
-    heroBannerFile = 'banner-noon.gif';
-    heroAlt = 'Vanilla-Nya — Building for the web.';
+    timeFile = 'time-noon.gif';
+    timeAlt = 'Good afternoon~ ♪ (WIB)';
   }
 
   if (fs.existsSync(README_PATH)) {
     let readme = fs.readFileSync(README_PATH, 'utf8');
-    const heroBlock = `<!-- HERO_BANNER_START -->
+    const timeBlock = `<!-- TIME_INDICATOR_START -->
 <p align="center">
-  <img src="./assets/${heroBannerFile}" alt="${heroAlt}" width="100%" />
+  <img src="./assets/${timeFile}" alt="${timeAlt}" width="100%" />
 </p>
-<!-- HERO_BANNER_END -->`;
-    const heroRegex = /<!-- HERO_BANNER_START -->[\s\S]*?<!-- HERO_BANNER_END -->/;
-    if (heroRegex.test(readme)) {
-      readme = readme.replace(heroRegex, heroBlock);
+<!-- TIME_INDICATOR_END -->`;
+    const timeRegex = /<!-- TIME_INDICATOR_START -->[\s\S]*?<!-- TIME_INDICATOR_END -->/;
+    if (timeRegex.test(readme)) {
+      readme = readme.replace(timeRegex, timeBlock);
     }
 
     const block = countdownInfo.isBirthday
@@ -651,7 +651,7 @@ async function main() {
     fs.writeFileSync(README_PATH, readme, 'utf8');
   }
 
-  console.log(`Active hero banner (WIB hour=${wibHour}): ${heroBannerFile}`);
+  console.log(`Active time indicator (WIB hour=${wibHour}): ${timeFile}`);
 
   console.log(
     `Updated activity.svg (contributions=${contrib.totalContributions}, stars=${stars}, followers=${user.followers}, projects=${projectCount})`
