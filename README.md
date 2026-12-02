@@ -34,26 +34,32 @@
 
 <p align="center">
   <a href="https://drive.google.com/file/d/1OXRAVNAVlxDPreVEWFRI7IcamIfrb2bu/view?usp=drive_link">
-    <img src="./assets/ach-1-poster.svg" width="32%" alt="Juara 1 Desain Poster - Semester 1 &amp; 2" />
+    <img src="./assets/ach-1-poster.gif" width="32%" alt="Juara 1 Desain Poster - Semester 1 &amp; 2" />
   </a>
   &nbsp;
   <a href="https://drive.google.com/file/d/1pRlRavbSIAJ_EqMwYRSWX4Cs2KqrFvbM/view?usp=drive_link">
-    <img src="./assets/ach-2-app.svg" width="32%" alt="Juara 1 Aplikasi - Semester 3" />
+    <img src="./assets/ach-2-app.gif" width="32%" alt="Juara 1 Aplikasi - Semester 3" />
   </a>
   &nbsp;
   <a href="https://drive.google.com/file/d/1pRlRavbSIAJ_EqMwYRSWX4Cs2KqrFvbM/view?usp=drive_link">
-    <img src="./assets/ach-3-web.svg" width="32%" alt="Juara 1 Sistem &amp; Aplikasi Web - Semester 4" />
+    <img src="./assets/ach-3-web.gif" width="32%" alt="Juara 1 Sistem &amp; Aplikasi Web - Semester 4" />
   </a>
 </p>
 
 <br />
 
-<h2 align="center">Community Impact</h2>
-<p align="center"><sub>Campus community service (Pengabdian Masyarakat) in Rambipuji, Jember.</sub></p>
+<h2 align="center">Campus &amp; Community Impact</h2>
+<p align="center"><sub>Production campus portal at Politeknik Negeri Jember &amp; community service in Rambipuji.</sub></p>
 
 <p align="center">
   <a href="https://github.com/Vanilla-Nya/katalog_kasno_by_relva_studio">
-    <img src="./assets/community-revtalog.svg" width="100%" alt="REVTALOG — Katalog UMKM Rambipuji" />
+    <img src="./assets/community-revtalog.gif" width="100%" alt="REVTALOG — Katalog UMKM Rambipuji" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://jti.polije.ac.id/jtiaspirasi">
+    <img src="./assets/campus-aspirasi.svg" width="100%" alt="AspirasiJTI — Portal Pelaporan JTI Polije" />
   </a>
 </p>
 
