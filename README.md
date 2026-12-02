@@ -48,6 +48,17 @@
 
 <br />
 
+<h2 align="center">Community Impact</h2>
+<p align="center"><sub>Campus community service (Pengabdian Masyarakat) in Rambipuji, Jember.</sub></p>
+
+<p align="center">
+  <a href="https://github.com/Vanilla-Nya/katalog_kasno_by_relva_studio">
+    <img src="./assets/community-revtalog.svg" width="100%" alt="REVTALOG — Katalog UMKM Rambipuji" />
+  </a>
+</p>
+
+<br />
+
 <!-- COUNTDOWN_START -->
 <p align="center">
   <img src="./assets/countdown.svg" width="100%" alt="Countdown to 11.11 ♪" />
