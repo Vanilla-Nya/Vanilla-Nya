@@ -1,10 +1,10 @@
 {
   "board": [
+    "O",
     null,
     null,
     null,
-    null,
-    null,
+    "X",
     null,
     null,
     null,
@@ -13,8 +13,8 @@
   "status": "playing",
   "winner": null,
   "winLine": [],
-  "lastMoveBy": null,
-  "lastCell": null,
+  "lastMoveBy": "O",
+  "lastCell": 0,
   "scores": {
     "player": 0,
     "bot": 0,
