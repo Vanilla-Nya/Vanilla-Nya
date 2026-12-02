@@ -1,0 +1,24 @@
+{
+  "board": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "status": "playing",
+  "winner": null,
+  "winLine": [],
+  "lastMoveBy": null,
+  "lastCell": null,
+  "scores": {
+    "player": 0,
+    "bot": 0,
+    "draws": 0
+  },
+  "totalGames": 0
+}

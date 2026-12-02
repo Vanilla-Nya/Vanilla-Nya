@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="92" viewBox="0 0 380 92" fill="none">
+  <rect x="1" y="1" width="378" height="90" rx="16" fill="#FFFFFF" stroke="#E2C4F9" stroke-width="1.5"/>
+
+  <rect x="16" y="14" width="114" height="22" rx="11" fill="#F8F4FF" stroke="#E2C4F9" stroke-width="1"/>
+  <text x="73" y="29" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="800" letter-spacing="0.8" fill="#5E1B8C" text-anchor="middle">YOUR TURN (X)</text>
+
+  <text x="362" y="29" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="700" fill="#7E4A9E" text-anchor="end">You 0  ·  Draw 0  ·  Elysia 0</text>
+
+  <line x1="16" y1="47" x2="364" y2="47" stroke="#E2C4F9" stroke-width="1"/>
+
+  <text x="190" y="71" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600" fill="#5E1B8C" text-anchor="middle">Click any empty tile below to play!</text>
+</svg>
