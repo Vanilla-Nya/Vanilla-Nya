@@ -29,12 +29,20 @@
 
 <br />
 
-<h2 align="center">Achievements &amp; Milestones</h2>
-<p align="center"><sub>Highlights from Relva Studio &amp; engineering journey.</sub></p>
+<h2 align="center">Achievements</h2>
+<p align="center"><sub>TIF Exhibition awards from Politeknik Negeri Jember.</sub></p>
 
 <p align="center">
-  <a href="https://relvastudio.com">
-    <img src="./assets/achievements.svg" width="100%" alt="Relva Studio Achievements &amp; Milestones" />
+  <a href="https://drive.google.com/file/d/1OXRAVNAVlxDPreVEWFRI7IcamIfrb2bu/view?usp=drive_link">
+    <img src="./assets/ach-1-poster.svg" width="32%" alt="Juara 1 Desain Poster - Semester 1 &amp; 2" />
+  </a>
+  &nbsp;
+  <a href="https://drive.google.com/file/d/1pRlRavbSIAJ_EqMwYRSWX4Cs2KqrFvbM/view?usp=drive_link">
+    <img src="./assets/ach-2-app.svg" width="32%" alt="Juara 1 Aplikasi - Semester 3" />
+  </a>
+  &nbsp;
+  <a href="https://drive.google.com/file/d/1pRlRavbSIAJ_EqMwYRSWX4Cs2KqrFvbM/view?usp=drive_link">
+    <img src="./assets/ach-3-web.svg" width="32%" alt="Juara 1 Sistem &amp; Aplikasi Web - Semester 4" />
   </a>
 </p>
 
@@ -72,12 +80,4 @@
     <img src="./assets/game/btn-new-game.svg" height="38" alt="New Game" />
   </a>
 </p>
-<!-- GAME_BOARD_END -->
-
-<br />
-
-<h2 align="center">Mini-game</h2>
-<p align="center"><sub>Play REV Tic-Tac-Toe against Elysia! Click any tile to make your move via GitHub Issues.</sub></p>
-
-<!-- GAME_BOARD_START -->
 <!-- GAME_BOARD_END -->

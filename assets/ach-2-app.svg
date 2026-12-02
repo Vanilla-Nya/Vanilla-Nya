@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="286" height="252" viewBox="0 0 286 252" fill="none">
+  <defs>
+    <linearGradient id="cert2Bg" x1="12" y1="12" x2="274" y2="146" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8F4FF"/>
+      <stop offset="55%" stop-color="#F0F5FA"/>
+      <stop offset="100%" stop-color="#EFE4FF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card Shell -->
+  <rect x="1" y="1" width="284" height="250" rx="16" fill="#FFFFFF" stroke="#E2C4F9" stroke-width="1.5"/>
+
+  <!-- Mini Certificate Preview Box -->
+  <rect x="12" y="12" width="262" height="134" rx="12" fill="url(#cert2Bg)" stroke="#E2C4F9" stroke-width="1"/>
+
+  <!-- Top Semester Pill + Medal -->
+  <rect x="22" y="22" width="90" height="20" rx="10" fill="#FFFFFF" stroke="#E2C4F9" stroke-width="1"/>
+  <text x="67" y="35.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="9" font-weight="800" letter-spacing="0.7" fill="#7E4A9E" text-anchor="middle">SEMESTER 3</text>
+
+  <circle cx="250" cy="32" r="12" fill="#FFFFFF" stroke="#E2C4F9" stroke-width="1"/>
+  <path d="M245 28 H255 L254 33 C253.5 35 252 36 250 36 C248 36 246.5 35 246 33 Z M250 36 V39 M247 39 H253" stroke="#B577F2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+  <!-- Certificate Center Text -->
+  <text x="143" y="64" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="9.5" font-weight="800" letter-spacing="0.6" fill="#B577F2" text-anchor="middle">PRAKTEK DOKTER MANDIRI</text>
+  <text x="143" y="90" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="22" font-weight="900" letter-spacing="0.5" fill="#5E1B8C" text-anchor="middle">JUARA 1</text>
+
+  <rect x="96" y="99" width="94" height="20" rx="6" fill="#B577F2"/>
+  <text x="143" y="112.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="9.5" font-weight="800" letter-spacing="1" fill="#FFFFFF" text-anchor="middle">APLIKASI</text>
+
+  <text x="143" y="135" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="8.5" font-weight="600" fill="#7E4A9E" text-anchor="middle">TIF Exhibition · Polije 2025/2026</text>
+
+  <!-- Card Footer Details -->
+  <text x="16" y="172" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15" font-weight="800" fill="#5E1B8C">1st Winner App Dev</text>
+  <text x="16" y="192" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="500" fill="#7E4A9E">Health app innovation · Sem 3</text>
+
+  <rect x="16" y="212" width="114" height="24" rx="12" fill="#F0F5FA" stroke="#E2C4F9" stroke-width="1"/>
+  <circle cx="28" cy="224" r="3.5" fill="#B577F2"/>
+  <text x="38" y="228" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" font-weight="700" fill="#5E1B8C">Certificate ↗</text>
+
+  <path d="M254 224 H266 M261 219 L266 224 L261 229" stroke="#B577F2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
