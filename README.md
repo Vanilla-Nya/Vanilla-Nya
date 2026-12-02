@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Vanilla-Nya — Building things for the web." width="100%" />
+  <img src="./assets/banner.gif" alt="Vanilla-Nya — Building for the web." width="100%" />
 </p>
 
 <p align="center">
