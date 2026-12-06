@@ -14,7 +14,7 @@
 
 <!-- TIME_INDICATOR_START -->
 <p align="center">
-  <img src="./assets/time-noon.gif" alt="Good afternoon~ ♪ (WIB)" width="100%" />
+  <img src="./assets/time-night.gif" alt="Good night~ ♪ (WIB)" width="100%" />
 </p>
 <!-- TIME_INDICATOR_END -->
 
