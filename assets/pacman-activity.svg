@@ -586,6 +586,7 @@
     <rect x="815" y="52" width="11" height="11" rx="3" fill="#F0F5FA" stroke="#E2C4F9" stroke-width="0.6"/>
     <rect x="815" y="67" width="11" height="11" rx="3" fill="#F0F5FA" stroke="#E2C4F9" stroke-width="0.6"/>
     <rect x="815" y="82" width="11" height="11" rx="3" fill="#F0F5FA" stroke="#E2C4F9" stroke-width="0.6"/>
+    <rect x="815" y="97" width="11" height="11" rx="3" fill="#F0F5FA" stroke="#E2C4F9" stroke-width="0.6"/>
 
     <!-- Active Contribution Squares (eaten as Pac-Man passes) -->
     <rect class="c_0_0" x="35" y="22" width="11" height="11" rx="3" fill="#B577F2"/>
