@@ -204,6 +204,8 @@
     .c_48_3 { animation: k_c_48_3 16s linear infinite; }
     @keyframes k_c_48_4 { 0%, 74.87% { opacity: 1; } 75.17%, 96.5% { opacity: 0; } 99.5%, 100% { opacity: 1; } }
     .c_48_4 { animation: k_c_48_4 16s linear infinite; }
+    @keyframes k_c_52_2 { 0%, 93.05% { opacity: 1; } 93.35%, 96.5% { opacity: 0; } 99.5%, 100% { opacity: 1; } }
+    .c_52_2 { animation: k_c_52_2 16s linear infinite; }
   </style>
 
   <!-- Outer Card Shell -->
@@ -622,6 +624,7 @@
     <rect class="c_47_6" x="740" y="112" width="11" height="11" rx="3" fill="#5E1B8C"/>
     <rect class="c_48_3" x="755" y="67" width="11" height="11" rx="3" fill="#5E1B8C"/>
     <rect class="c_48_4" x="755" y="82" width="11" height="11" rx="3" fill="#E9D2FC"/>
+    <rect class="c_52_2" x="815" y="52" width="11" height="11" rx="3" fill="#E9D2FC"/>
 
     <!-- Animated Pac-Man -->
     <g class="pac-mover">

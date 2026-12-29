@@ -15,7 +15,7 @@
 
   <!-- Stats -->
   
-    <text x="38" y="58" font-family="'Outfit', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="30" font-weight="800" fill="#5E1B8C">260</text>
+    <text x="38" y="58" font-family="'Outfit', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="30" font-weight="800" fill="#5E1B8C">261</text>
     <text x="38" y="82" font-family="'Outfit', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600" fill="#7E4A9E">Contributions</text>
     <text x="246" y="58" font-family="'Outfit', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="30" font-weight="800" fill="#5E1B8C">2</text>
     <text x="246" y="82" font-family="'Outfit', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="600" fill="#7E4A9E">Stars</text>
@@ -31,21 +31,21 @@
   <text x="38" y="131" font-family="'Outfit', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="700" fill="#5E1B8C">Languages</text>
 
   <g clip-path="url(#langBarClip)">
-      <rect x="38" y="142" width="405" height="9" fill="#5E1B8C"/>
-      <rect x="443" y="142" width="176" height="9" fill="#B577F2"/>
-      <rect x="619" y="142" width="120" height="9" fill="#FFB5E8"/>
-      <rect x="739" y="142" width="37" height="9" fill="#8F5CD9"/>
-      <rect x="776" y="142" width="46" height="9" fill="#E2C4F9"/>
+      <rect x="38" y="142" width="402" height="9" fill="#5E1B8C"/>
+      <rect x="440" y="142" width="180" height="9" fill="#B577F2"/>
+      <rect x="620" y="142" width="120" height="9" fill="#FFB5E8"/>
+      <rect x="740" y="142" width="37" height="9" fill="#8F5CD9"/>
+      <rect x="777" y="142" width="45" height="9" fill="#E2C4F9"/>
   </g>
 
   <!-- Language Legend -->
   
     <circle cx="43" cy="173" r="4.5" fill="#5E1B8C"/>
-    <text x="54" y="177" font-family="'Outfit', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600" fill="#7E4A9E">JavaScript 51.6%</text>
+    <text x="54" y="177" font-family="'Outfit', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600" fill="#7E4A9E">JavaScript 51.3%</text>
     <circle cx="199" cy="173" r="4.5" fill="#B577F2"/>
-    <text x="210" y="177" font-family="'Outfit', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600" fill="#7E4A9E">Dart 22.5%</text>
+    <text x="210" y="177" font-family="'Outfit', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600" fill="#7E4A9E">Dart 23.0%</text>
     <circle cx="355" cy="173" r="4.5" fill="#FFB5E8"/>
-    <text x="366" y="177" font-family="'Outfit', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600" fill="#7E4A9E">HTML 15.4%</text>
+    <text x="366" y="177" font-family="'Outfit', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600" fill="#7E4A9E">HTML 15.3%</text>
     <circle cx="511" cy="173" r="4.5" fill="#8F5CD9"/>
     <text x="522" y="177" font-family="'Outfit', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12" font-weight="600" fill="#7E4A9E">Java 4.7%</text>
     <circle cx="667" cy="173" r="4.5" fill="#E2C4F9"/>
